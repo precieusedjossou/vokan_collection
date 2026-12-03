@@ -1,0 +1,40 @@
+VOKAN — AJOUTER ET MODIFIER LES SACS
+
+ORDRE DES PHOTOS SUR LE SITE
+1. Tote bag vert
+2. Tote bag violet
+3. Tote bag marron
+4. Tote bag noir
+5. Tote bag multicolore
+6. Tote bag noir et blanc
+
+PRIX
+Les six sacs sont affichés à 20 000 FCFA.
+Le site calcule automatiquement l'équivalent en euros avec le taux fixe de 1 EUR = 655,957 FCFA.
+Pour changer un prix, modifiez uniquement la valeur de la propriété price dans src/data/products.js.
+
+AJOUTER UN NOUVEAU SAC PLUS TARD
+1. Préparez la photo du sac au format .webp, .jpg ou .png.
+2. Copiez cette photo dans le dossier public/images.
+3. Ouvrez src/data/products.js.
+4. Ajoutez un nouvel objet dans le tableau products, juste avant le crochet fermant ];.
+5. Donnez-lui un id unique (par exemple 7), un nom, un prix en FCFA, le chemin de la photo et une description.
+
+EXEMPLE À COPIER :
+{
+  id: 7,
+  name: 'Tote bag beige',
+  price: 20000,
+  image: '/images/tote-beige.webp',
+  description: 'Décrivez ici la matière, les couleurs et les détails du sac.'
+}
+
+IMPORTANT
+- Le nom du fichier dans image doit être exactement le même que celui de la photo placée dans public/images.
+- Chaque sac doit avoir un id différent.
+- Saisissez le prix uniquement en FCFA : le prix en euros s'affiche automatiquement.
+- Les nouvelles cartes apparaissent automatiquement sur le site, dans le panier et dans la commande WhatsApp.
+
+BANNIÈRE ET TEXTE
+La bannière conserve le logo VOKAN au centre.
+Au-dessus des produits, le site affiche uniquement : « DES CRÉATIONS. UNE IDENTITÉ. »
